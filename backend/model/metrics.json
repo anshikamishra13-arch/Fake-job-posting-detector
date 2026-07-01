@@ -1,0 +1,124 @@
+{
+  "roc_auc": 1.0,
+  "confusion_matrix": [
+    [
+      984,
+      0
+    ],
+    [
+      0,
+      216
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 984.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 216.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1200.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1200.0
+    }
+  },
+  "top_signals": [
+    {
+      "feature": "num__vague_requirements",
+      "weight": 2.7805
+    },
+    {
+      "feature": "num__exclamation_count",
+      "weight": 1.0134
+    },
+    {
+      "feature": "num__word_count",
+      "weight": -0.9112
+    },
+    {
+      "feature": "num__money_keyword_count",
+      "weight": 0.8957
+    },
+    {
+      "feature": "num__urgent_keyword_count",
+      "weight": 0.7699
+    },
+    {
+      "feature": "num__has_company_logo",
+      "weight": -0.6673
+    },
+    {
+      "feature": "num__personal_email_domain",
+      "weight": 0.4705
+    },
+    {
+      "feature": "num__requires_upfront_payment",
+      "weight": 0.4235
+    },
+    {
+      "feature": "num__telecommuting",
+      "weight": 0.3472
+    },
+    {
+      "feature": "num__has_salary_range",
+      "weight": -0.2665
+    },
+    {
+      "feature": "tfidf__partners",
+      "weight": 0.2203
+    },
+    {
+      "feature": "tfidf__forward",
+      "weight": 0.1902
+    },
+    {
+      "feature": "tfidf__forward portion",
+      "weight": 0.1902
+    },
+    {
+      "feature": "tfidf__overseas",
+      "weight": 0.1902
+    },
+    {
+      "feature": "tfidf__overseas partners",
+      "weight": 0.1902
+    },
+    {
+      "feature": "tfidf__payments",
+      "weight": 0.1902
+    },
+    {
+      "feature": "tfidf__payments simply",
+      "weight": 0.1902
+    },
+    {
+      "feature": "tfidf__portion",
+      "weight": 0.1902
+    },
+    {
+      "feature": "tfidf__portion overseas",
+      "weight": 0.1902
+    },
+    {
+      "feature": "tfidf__receive",
+      "weight": 0.1902
+    }
+  ],
+  "n_samples": 6000,
+  "fake_rate": 0.18
+}

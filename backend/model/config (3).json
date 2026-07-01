@@ -1,0 +1,30 @@
+{
+  "structured_fields": [
+    "has_company_logo",
+    "has_questions",
+    "telecommuting",
+    "has_salary_range",
+    "personal_email_domain",
+    "requires_upfront_payment"
+  ],
+  "numeric_fields": [
+    "has_company_logo",
+    "has_questions",
+    "telecommuting",
+    "has_salary_range",
+    "personal_email_domain",
+    "requires_upfront_payment",
+    "word_count",
+    "exclamation_count",
+    "urgent_keyword_count",
+    "money_keyword_count",
+    "vague_requirements"
+  ],
+  "text_fields": [
+    "job_title",
+    "company_profile",
+    "description",
+    "requirements",
+    "benefits"
+  ]
+}
